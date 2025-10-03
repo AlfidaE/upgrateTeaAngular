@@ -28,9 +28,12 @@
               "src/assets"
             ],
             "styles": [
+              "node_modules/animate.css/animate.min.css",
               "src/styles.scss"
             ],
-            "scripts": []
+            "scripts": [
+              "node_modules/wowjs/dist/wow.min.js"
+            ]
           },
           "configurations": {
             "production": {
@@ -96,12 +99,18 @@
               "src/assets"
             ],
             "styles": [
+              "node_modules/animate.css/animate.min.css",
               "src/styles.scss"
             ],
-            "scripts": []
+            "scripts": [
+              "node_modules/wowjs/dist/wow.min.js"
+            ]
           }
         }
       }
     }
+  },
+  "cli": {
+    "analytics": "0a1471a6-73bd-4741-96f3-12899a7ea0ce"
   }
 }
