@@ -4,8 +4,8 @@ import { MainRoutingModule } from './main-routing.module';
 import {MainComponent} from "./main.component";
 import {SharedModule} from "../../shared/shared.module";
 import {RouterModule} from "@angular/router";
-import {NgbAccordionConfig, NgbAccordionModule, NgbModule} from "@ng-bootstrap/ng-bootstrap";
-import {FormsModule} from "@angular/forms";
+import {NgbAccordionModule, NgbModule} from "@ng-bootstrap/ng-bootstrap";
+
 
 
 @NgModule({
