@@ -2,6 +2,7 @@ import {AfterViewInit, Component, OnInit} from '@angular/core';
 import { ActivatedRoute, Router } from '@angular/router';
 import { HttpClient } from '@angular/common/http';
 import {ProductType} from "../../../../types/product.type";
+import {environment} from "../../../../environments/environment";
 declare var WOW: any;
 
 @Component({
@@ -27,7 +28,7 @@ export class CardComponent implements OnInit, AfterViewInit {
   ngOnInit(): void {
     this.activatedRoute.params.subscribe((params) => {
       if (params['id']) {
-        this.http.get<ProductType[]>('https://testologia.ru/tea')
+        this.http.get<ProductType[]>(environment.apiURL + 'tea')
           .subscribe({
             next: (data: ProductType[]) => {
               const foundProduct = data.find(p => p.id === +params['id']);

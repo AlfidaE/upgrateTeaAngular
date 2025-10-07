@@ -71,9 +71,6 @@
   padding: 19px 0 19px 15px;
 }
 
-/* Importing Bootstrap SCSS file. */
-@import 'bootstrap/scss/bootstrap';
-
 /* Кастомные стили для модального окна */
 .custom-modal .modal-dialog {
   max-width: 400px;
@@ -84,9 +81,6 @@
 //  visibility: hidden;
 //}
 
-
-/* Importing Bootstrap SCSS file. */
-@import 'bootstrap/scss/bootstrap';
 
 /* Стили для карусели ng-bootstrap */
 .carousel-with-margin {

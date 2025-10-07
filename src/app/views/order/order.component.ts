@@ -2,6 +2,7 @@ import { Component, OnInit } from '@angular/core';
 import { FormBuilder, FormGroup, Validators } from "@angular/forms";
 import { ActivatedRoute } from "@angular/router";
 import { HttpClient } from '@angular/common/http';
+import {environment} from "../../../environments/environment";
 
 @Component({
   selector: 'app-order',
@@ -95,7 +96,7 @@ export class OrderComponent implements OnInit {
       comment: this.orderForm.get('comment')?.value || ''
     };
 
-    this.http.post<{success: number}>('https://testologia.ru/order-tea', formData)
+    this.http.post<{success: number}>(environment.apiURL + 'order-tea', formData)
       .subscribe({
         next: (response) => {
           this.isLoading = false;

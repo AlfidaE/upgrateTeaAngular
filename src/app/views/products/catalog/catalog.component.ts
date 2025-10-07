@@ -1,6 +1,7 @@
 import {AfterViewInit, Component, OnInit} from '@angular/core';
 import { HttpClient } from '@angular/common/http';
 import {ProductType} from "../../../../types/product.type";
+import {environment} from "../../../../environments/environment";
 
 declare var WOW: any;
 
@@ -15,7 +16,7 @@ export class CatalogComponent implements OnInit, AfterViewInit {
   constructor(private http: HttpClient) { }
 
   ngOnInit(): void {
-    this.http.get<ProductType[]>('https://testologia.ru/tea')
+    this.http.get<ProductType[]>(environment.apiURL + 'tea')
       .subscribe({
         next: (data: ProductType[]) => {
           this.products = data.map(product => ({
